@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Navis Calculator</string>
+    <string name="title">Navis Calculator</string>
+    <string name="service_checking">Đang kiểm tra Binder service…</string>
+    <string name="service_connected">Đã kết nối navis.calculator.ICalculator/default</string>
+    <string name="service_unavailable">Không tìm thấy calculator service</string>
+    <string name="retry">Kết nối lại</string>
+    <string name="first_operand">Số thứ nhất</string>
+    <string name="second_operand">Số thứ hai</string>
+    <string name="add">Cộng</string>
+    <string name="subtract">Trừ</string>
+    <string name="multiply">Nhân</string>
+    <string name="divide">Chia</string>
+    <string name="result_placeholder">Kết quả sẽ hiện ở đây</string>
+    <string name="invalid_number">Vui lòng nhập hai số hữu hạn hợp lệ.</string>
+    <string name="calculating">Đang tính…</string>
+    <string name="service_error">Lỗi từ service: %1$s</string>
+</resources>
