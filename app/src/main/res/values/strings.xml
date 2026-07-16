@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Navis CAN Demo</string>
+    <string name="service_not_connected">Service: Not Connected</string>
+    <string name="service_connected">Service: Connected</string>
+    <string name="interface_status">Interface: can0</string>
+    <string name="bitrate_status">Bitrate: 500000</string>
+    <string name="can_closed">CAN status: Closed</string>
+    <string name="can_opened">CAN status: Opened</string>
+    <string name="can_receiving">CAN status: Receiving</string>
+    <string name="can_error">CAN status: Error</string>
+    <string name="connect_service">Connect Service</string>
+    <string name="open_can">Open CAN</string>
+    <string name="can_settings">CAN Settings</string>
+    <string name="apply_bitrate">Apply Bitrate</string>
+    <string name="send_frame">Send Frame</string>
+    <string name="receive_frame">Receive Frame</string>
+    <string name="can_id_hint">CAN ID, e.g. 300 or 0x300</string>
+    <string name="data_hint">HEX data, max 8 bytes</string>
+    <string name="default_can_id">300</string>
+    <string name="default_data">02 10 01 00 00 00 00 00</string>
+    <string name="standard_frame">Standard</string>
+    <string name="extended_frame">Extended</string>
+    <string name="close_can">Close CAN</string>
+    <string name="start_receive">Start Receive</string>
+    <string name="stop_receive">Stop Receive</string>
+    <string name="clear_log">Clear Log</string>
+
+    <string-array name="bitrate_options">
+        <item>500000</item>
+        <item>125000</item>
+        <item>250000</item>
+        <item>1000000</item>
+    </string-array>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navis_background">#F7F9FC</color>
+    <color name="navis_text_primary">#17212B</color>
+    <color name="navis_text_secondary">#697684</color>
+    <color name="navis_primary">#1D6F8F</color>
+    <color name="navis_primary_dark">#0F4F66</color>
+    <color name="navis_log_background">#111820</color>
+    <color name="navis_log_text">#D8F3DC</color>
+</resources>
