@@ -1,0 +1,3 @@
+type navis_calculator_service, service_manager_type;
+type navis_gpio_service, service_manager_type;
+type navis_can_service, service_manager_type;

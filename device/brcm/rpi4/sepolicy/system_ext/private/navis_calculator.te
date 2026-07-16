@@ -1,0 +1,31 @@
+type navis_services, coredomain, domain;
+type navis_services_exec, system_file_type, file_type, exec_type;
+
+init_daemon_domain(navis_services)
+
+binder_use(navis_services)
+binder_service(navis_services)
+add_service(navis_services, navis_calculator_service)
+add_service(navis_services, navis_gpio_service)
+add_service(navis_services, navis_can_service)
+
+# SocketCAN raw socket used by CanService.
+allow navis_services self:can_socket { create bind read write ioctl };
+allowxperm navis_services self:can_socket ioctl SIOCGIFINDEX;
+
+allow platform_app { navis_calculator_service navis_gpio_service navis_can_service }:service_manager find;
+binder_call(platform_app, navis_services)
+
+allow system_app { navis_calculator_service navis_gpio_service navis_can_service }:service_manager find;
+binder_call(system_app, navis_services)
+
+allow priv_app { navis_calculator_service navis_gpio_service navis_can_service }:service_manager find;
+binder_call(priv_app, navis_services)
+
+userdebug_or_eng(`
+    allow untrusted_app_all { navis_calculator_service navis_gpio_service navis_can_service }:service_manager find;
+    binder_call(untrusted_app_all, navis_services)
+
+    allow shell { navis_calculator_service navis_gpio_service navis_can_service }:service_manager find;
+    binder_call(shell, navis_services)
+')

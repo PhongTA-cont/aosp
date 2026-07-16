@@ -1,0 +1,90 @@
+sh_binary {
+    name: "demo_service_sh",
+    src: "demo_service.sh",
+    filename: "demo_service.sh"
+}
+
+aidl_interface
+{
+    name: "navis.calculator",
+    srcs: ["aidl/navis/calculator/ICalculator.aidl"],
+    local_include_dir: "aidl",
+    unstable: true,
+    backend:
+    {
+        java:
+        {
+            enabled: true,
+        },
+        cpp:
+        {
+            enabled: true,
+        },
+        ndk:
+        {
+            enabled: true,
+        },
+    },
+}
+
+aidl_interface
+{
+    name: "navis.gpio",
+    srcs: ["aidl/navis/gpio/IGpio.aidl"],
+    local_include_dir: "aidl",
+    unstable: true,
+    backend:
+    {
+        java:
+        {
+            enabled: true,
+        },
+        cpp:
+        {
+            enabled: true,
+        },
+        ndk:
+        {
+            enabled: true,
+        },
+    },
+}
+
+aidl_interface
+{
+    name: "navis.can",
+    srcs: ["aidl/navis/can/ICan.aidl"],
+    local_include_dir: "aidl",
+    unstable: true,
+    backend:
+    {
+        java:
+        {
+            enabled: true,
+        },
+        cpp:
+        {
+            enabled: true,
+        },
+        ndk:
+        {
+            enabled: true,
+        },
+    },
+}
+
+cc_binary
+{
+    name: "navis_services",
+    srcs: ["main.cpp","CalculatorService.cpp", "GpioService.cpp", "CanService.cpp"],
+    init_rc: ["navis_services.rc"],
+    shared_libs:[
+        "libbinder_ndk",
+        "liblog",
+        "libbase",
+        "navis.calculator-ndk",
+        "navis.gpio-ndk",
+        "navis.can-ndk",
+        "libgpiod"
+    ],
+}

@@ -1,0 +1,3 @@
+navis.calculator.ICalculator/default  u:object_r:navis_calculator_service:s0
+navis.gpio.IGpio/default  u:object_r:navis_gpio_service:s0
+navis.can.ICan/default  u:object_r:navis_can_service:s0
