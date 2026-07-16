@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.library'
+}
+android {
+    namespace 'com.navis.musicplayer.shared'
+    compileSdk 36
+
+    defaultConfig {
+        minSdk 28
+        targetSdk 36
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+dependencies {
+    implementation libs.androidx.core.ktx
+    implementation libs.androidx.media
+}

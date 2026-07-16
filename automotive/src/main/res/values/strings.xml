@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Navis Music Player</string>
+    <string name="connecting">Connecting to Navis Music Service…</string>
+    <string name="service_suspended">Music service connection was suspended</string>
+    <string name="service_connection_failed">Cannot connect to Navis Music Service</string>
+    <string name="untitled_track">(untitled)</string>
+    <string name="track_row">%1$s\n%2$s</string>
+    <string name="no_tracks_found">No tracks found in Music or Download</string>
+    <string name="audio_permission_required">Audio permission is required</string>
+    <plurals name="tracks_found">
+        <item quantity="one">Found %1$d track. Tap it to play.</item>
+        <item quantity="other">Found %1$d tracks. Tap a track to play.</item>
+    </plurals>
+    <string name="load_music_failed">Cannot load music from %1$s</string>
+    <string name="permission_denied">Permission denied: the app cannot scan local audio</string>
+    <string name="scan">Scan</string>
+    <string name="online_tab">Online</string>
+    <string name="offline_tab">Offline</string>
+    <string name="online_section_title">Online music</string>
+    <string name="offline_section_title">Offline music</string>
+    <string name="previous">Previous</string>
+    <string name="play_offline">Offline</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="stop">Stop</string>
+    <string name="online_url_hint">Optional: Deezer API URL or audio preview URL</string>
+    <string name="play_online">Online</string>
+    <string name="online_url_missing_fallback">No online URL yet, playing offline music</string>
+    <string name="no_network_fallback">No network, playing offline music</string>
+    <string name="playing_online">Playing online stream…</string>
+    <string name="playing_online_named">Loading online preview: %1$s</string>
+    <plurals name="online_tracks_found">
+        <item quantity="one">Found %1$d online preview. Tap it to play.</item>
+        <item quantity="other">Found %1$d online previews. Tap a song to play.</item>
+    </plurals>
+    <string name="need_wifi_for_online">Cần kết nối WiFi để tải danh sách online</string>
+    <string name="custom_online_song">Custom online song</string>
+    <string name="online_source">Online</string>
+    <string name="offline_source">Offline</string>
+    <string name="now_playing">Đang phát</string>
+    <string name="mini_player_empty">No song playing</string>
+    <string name="waiting_for_service">Waiting for the music service…</string>
+    <string name="scanning_music">Scanning local music…</string>
+    <string name="state_playing">Playing</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_loading">Loading</string>
+    <string name="state_error">Playback error</string>
+    <string name="state_stopped">Stopped</string>
+    <string name="state_with_title">%1$s: %2$s</string>
+</resources>
